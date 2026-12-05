@@ -1,15 +1,15 @@
 {
-  "poll_message_id": 777,
+  "poll_message_id": 795,
   "chat_id": "-1003952151441",
-  "category": "space",
-  "category_name": "🌌 Космос",
-  "img1_query": "astronomy",
-  "img2_query": "galaxy",
-  "img1_query_ru": "Астрономия",
-  "img2_query_ru": "Галактика",
-  "img1_path": "battle_images/20261128_011324_1.jpg",
-  "img2_path": "battle_images/20261128_011324_2.jpg",
-  "comparison_text": "Представьте, ночь на Земле ⭐️ словно космический пейзаж, снятый астронавтом с борта Artemis II, против величественной галактики 🌌, запечатленной среди французских Альп. Что вам ближе? Голосуйте уже сегодня!",
-  "created_at": "2026-11-28T01:13:30.997638+00:00",
-  "battle_date": "2026-11-28"
+  "category": "city",
+  "category_name": "🏙️ Город",
+  "img1_query": "cityscape",
+  "img2_query": "skyline",
+  "img1_query_ru": "Городской пейзаж",
+  "img2_query_ru": "Панорама города",
+  "img1_path": "battle_images/20261205_004244_1.jpg",
+  "img2_path": "battle_images/20261205_004244_2.jpg",
+  "comparison_text": "🌅 Город просыпается рано утром — 7 am shot. ☀️ А ночью город окутывает полная луна, создавая магическую панораму — full moon over city skyline. Кому больше нравится? 🎯 Голосуем под постом!",
+  "created_at": "2026-12-05T00:42:50.860665+00:00",
+  "battle_date": "2026-12-05"
 }
