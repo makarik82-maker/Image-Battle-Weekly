@@ -1,15 +1,15 @@
 {
-  "poll_message_id": 795,
+  "poll_message_id": 816,
   "chat_id": "-1003952151441",
-  "category": "city",
-  "category_name": "🏙️ Город",
-  "img1_query": "cityscape",
-  "img2_query": "skyline",
-  "img1_query_ru": "Городской пейзаж",
-  "img2_query_ru": "Панорама города",
-  "img1_path": "battle_images/20261205_004244_1.jpg",
-  "img2_path": "battle_images/20261205_004244_2.jpg",
-  "comparison_text": "🌅 Город просыпается рано утром — 7 am shot. ☀️ А ночью город окутывает полная луна, создавая магическую панораму — full moon over city skyline. Кому больше нравится? 🎯 Голосуем под постом!",
-  "created_at": "2026-12-05T00:42:50.860665+00:00",
-  "battle_date": "2026-12-05"
+  "category": "space",
+  "category_name": "🌌 Космос",
+  "img1_query": "stars",
+  "img2_query": "astronomy",
+  "img1_query_ru": "Звезды",
+  "img2_query_ru": "Астрономия",
+  "img1_path": "battle_images/20261212_091328_1.jpg",
+  "img2_path": "battle_images/20261212_091328_2.jpg",
+  "comparison_text": "🌙⭐ Представьте себе: кемпинг на границе Техаса и Оклахомы ночью превращается в астрономическую обсерваторию благодаря редкому затишью в небе! 🚀 Голосуйте за чистый космос вместе с нами!",
+  "created_at": "2026-12-12T09:13:34.870829+00:00",
+  "battle_date": "2026-12-12"
 }
