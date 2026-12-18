@@ -1,15 +1,15 @@
 {
-  "poll_message_id": 816,
+  "poll_message_id": 836,
   "chat_id": "-1003952151441",
-  "category": "space",
-  "category_name": "🌌 Космос",
-  "img1_query": "stars",
-  "img2_query": "astronomy",
-  "img1_query_ru": "Звезды",
-  "img2_query_ru": "Астрономия",
-  "img1_path": "battle_images/20261212_091328_1.jpg",
-  "img2_path": "battle_images/20261212_091328_2.jpg",
-  "comparison_text": "🌙⭐ Представьте себе: кемпинг на границе Техаса и Оклахомы ночью превращается в астрономическую обсерваторию благодаря редкому затишью в небе! 🚀 Голосуйте за чистый космос вместе с нами!",
-  "created_at": "2026-12-12T09:13:34.870829+00:00",
-  "battle_date": "2026-12-12"
+  "category": "animals",
+  "category_name": "🦁 Животные",
+  "img1_query": "tiger",
+  "img2_query": "wolf",
+  "img1_query_ru": "Тигр",
+  "img2_query_ru": "Волк",
+  "img1_path": "battle_images/20261218_214015_1.jpg",
+  "img2_path": "battle_images/20261218_214015_2.jpg",
+  "comparison_text": "🐯 В тигре читается мощь и сила, ❄️ а белый волк — символ тайны и осторожности. Кого выберете стражем леса? 🌲✨ Голосуйте уже сейчас!",
+  "created_at": "2026-12-18T21:40:21.073262+00:00",
+  "battle_date": "2026-12-18"
 }
