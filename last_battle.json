@@ -1,15 +1,15 @@
 {
-  "poll_message_id": 836,
+  "poll_message_id": 861,
   "chat_id": "-1003952151441",
-  "category": "animals",
-  "category_name": "🦁 Животные",
-  "img1_query": "tiger",
-  "img2_query": "wolf",
-  "img1_query_ru": "Тигр",
-  "img2_query_ru": "Волк",
-  "img1_path": "battle_images/20261218_214015_1.jpg",
-  "img2_path": "battle_images/20261218_214015_2.jpg",
-  "comparison_text": "🐯 В тигре читается мощь и сила, ❄️ а белый волк — символ тайны и осторожности. Кого выберете стражем леса? 🌲✨ Голосуйте уже сейчас!",
-  "created_at": "2026-12-18T21:40:21.073262+00:00",
-  "battle_date": "2026-12-18"
+  "category": "space",
+  "category_name": "🌌 Космос",
+  "img1_query": "nebula",
+  "img2_query": "cosmos",
+  "img1_query_ru": "Туманность",
+  "img2_query_ru": "Космос",
+  "img1_path": "battle_images/20261225_223238_1.jpg",
+  "img2_path": "battle_images/20261225_223238_2.jpg",
+  "comparison_text": "🌌✨ Орion Nebula — туманность, где рождаются звезды, словно космический инкубатор. 🪐⚡️ Kilonova — взрыв звёзд, мощнейший фейерверк во Вселенной. Кого выберете на голосование? 🗳️",
+  "created_at": "2026-12-25T22:32:43.863035+00:00",
+  "battle_date": "2026-12-25"
 }
